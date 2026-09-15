@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏪 UMKM Advisor
 
-## Getting Started
+An AI-assisted advisory engine designed for micro and small enterprises (UMKM / MSMEs). Powered by high-speed LLM inference, this platform provides contextual business analysis, financial diagnostics, and operational recommendations.
 
-First, run the development server:
+---
 
+## ⚡ Core Capabilities
+
+- **Automated Business Diagnostics:** Intelligent prompts tailored to analyze small business bottlenecks and operational challenges.
+- **Context-Aware Strategy:** Actionable strategies formulated around Indonesian local market dynamics and operational constraints.
+- **Fast Inference Pipeline:** Integrated with Groq LLM API for low-latency reasoning and responsive advisory feedback.
+- **Structured Reports:** Clean markdown formatting with categorized action items and priority matrices.
+
+---
+
+## 🛠️ Architecture & Stack
+
+- **Application Core:** Next.js & React 19
+- **LLM Engine:** Groq SDK (`groq-sdk`)
+- **Interface & Formatting:** Tailwind CSS, Lucide Icons, React Markdown
+- **Language:** TypeScript
+
+---
+
+## ⚙️ Setup & Execution
+
+### 1. Installation
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/848ill/umkm-advisor.git
+cd umkm-advisor
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Environment Configuration
+Create a `.env.local` file in the root directory:
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 3. Run Development Server
+```bash
+npm run dev
+```
